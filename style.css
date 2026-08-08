@@ -1,0 +1,341 @@
+/* Reset default page margins */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo-small {
+    height: 40px;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+nav .navlink {
+    font-size: 18px;
+    text-decoration: none;
+    color: #333;
+}
+
+.top-btn,
+.action-btn {
+    background-color: blue;
+    font-size: 18px;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 24px;
+}
+
+.banner {
+    background-image: url('./assets/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    min-height: 60vh;
+    padding: 60px 20px;
+    color: white;
+}
+
+.action-btn {
+    margin-top: 250px;
+}
+
+.title {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.introduce {
+    font-size: 38px;
+    text-align: center;
+    font-weight: 700;
+    margin: 50px;
+}
+
+.dev-info-1 {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding-bottom: 50px;
+
+}
+
+.dev-1,
+.dev-2 {
+    border: 1px solid rgb(202, 202, 202);
+    border-radius: 10px;
+}
+
+.dev-1 img,
+.dev-2 img {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.attributes1 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 20px;
+}
+
+.skills1 {
+    color: rgb(12, 104, 165);
+}
+
+.occupation1 {
+    color: rgb(95, 95, 95);
+}
+
+.dev-info-2 {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.skills2 {
+    color: rgb(12, 104, 165);
+}
+
+.occupation2 {
+    color: rgb(95, 95, 95);
+}
+
+.attributes2 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 20px;
+}
+
+.pricing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 50px 20px;
+}
+
+.pricing-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    box-sizing: border-box;
+
+}
+
+.card-std,
+.card-pro,
+.card-team {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: left;
+    max-width: 350px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    min-width: 380px;
+}
+
+.card-std .card1-title,
+.card-pro .card2-title,
+.card-team .card3-title {
+    margin-bottom: 10px;
+}
+
+.card1-title,
+.card2-title,
+.card3-title {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card1-title,
+.card3-title {
+    color: rgb(122, 122, 124);
+}
+
+ul li {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+ul li::marker {
+    color: #0c5ec9;
+}
+
+.card2-title {
+    color: #11abb1;
+}
+
+.secure {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.early-birds {
+    color: #5f5e5e;
+}
+
+p .early-birds {
+    padding-bottom: 10px;
+}
+
+.std-line,
+.team-line {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #b6b5b5;
+    size: 1px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.pro-line {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #464444;
+    size: 1px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.pricing-offer {
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 50px;
+    font-size: 13px;
+}
+
+h2 .pricing-title {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.cardprice {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card-pro {
+    background-color: #051d3d;
+}
+
+div.card-pro .cardprice {
+    color: white;
+}
+
+div.card-pro .pro-person {
+    color: rgb(156, 153, 153);
+}
+
+div .card-pro ul li {
+    color: rgb(184, 181, 181);
+
+}
+
+.std-person,
+.team-person {
+    color: rgb(114, 114, 114);
+}
+
+.btn-standard,
+.btn-pro,
+.btn-team {
+    font-size: 14px;
+    border-radius: 5px;
+    margin-top: 20px;
+
+}
+
+.btn-standard {
+    color: rgb(11, 150, 243);
+    border: 1px solid rgb(11, 150, 243);
+    font-size: 12px;
+    text-align: center;
+    min-width: 345px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.btn-pro {
+    color: rgb(246, 247, 248);
+    border: none;
+    background-color: rgb(12, 104, 165);
+    font-size: 12px;
+    text-align: center;
+    min-width: 345px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+}
+
+.btn-team {
+    color: rgb(11, 12, 12);
+    border: 1px solid rgb(5, 5, 5);
+    font-size: 12px;
+    min-width: 345px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 20px;
+    box-sizing: border-box;
+    padding: 20px 40px;
+    max-width: 100%;
+    background-color: rgb(118, 180, 221);
+}
+
+.sponsor-logos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    align-items: center;
+    justify-items: center;
+}
+.sponsor, .location, .faq{
+    color: rgb(7, 7, 7);
+}
+.sponsor-logos img {
+    width: 1inch;
+    height: 0.5 inch;
+    max-width: 100px;
+}
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    padding-left: 110px;
+}
